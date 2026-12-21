@@ -3,7 +3,7 @@
 # Captures
 
 **ATAK-CIV 4.6.0.5 amb el plugin atak-ca carregat.**<br>
-Els noms d'eines (Bloodhound, Geofence, Data Packages, Quick Pic…) es queden en anglès expressament: vegeu el
+Els noms d'eines (Bloodhound, Geofence, Data Packages, Quick Pic, Rubber Sheet…) es queden en anglès expressament: vegeu el
 [glossari](../GLOSARIO.md).
 
 [← Torna al README](../README.md)

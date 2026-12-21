@@ -20,6 +20,7 @@ Noms propis d'eines i argot que els usuaris d'ATAK reconeixen tal qual (els mate
 | Point Dropper | eina per col·locar punts |
 | Range & Bearing (R&B) | eina de distància i azimut |
 | Red X, Quick Pic, Lasso, Digital Pointer | |
+| Rubber Sheet, Rubber Model | superposar i ajustar imatges i models 3D al mapa |
 | Jumpmaster, Spot Map, Bullseye, Danger Close | |
 | 9-Line, 5-Line, CASEVAC, MEDEVAC, CAS | formats militars |
 | TAK Server, TAK, ATAK, WinTAK, iTAK | |
