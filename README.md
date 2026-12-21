@@ -8,7 +8,7 @@ Descripcions, configuració, avisos i diàlegs en català. Bloodhound, Geofence 
 Català · [🇬🇧 English](README.en.md)
 
 ![Llicència: GPL-3.0](https://img.shields.io/badge/llic%C3%A8ncia-GPL--3.0--or--later-blue?style=for-the-badge)
-![Estat: pendent de provar a ATAK](https://img.shields.io/badge/estat-pendent_de_provar-orange?style=for-the-badge)
+![Estat: provat a ATAK 4.6](https://img.shields.io/badge/estat-provat_a_ATAK_4.6-2ea44f?style=for-the-badge)
 
 ![ATAK-CIV 4.6](https://img.shields.io/badge/ATAK--CIV-4.6-6b7d2b?style=flat-square)
 ![Textos traduïts](https://img.shields.io/badge/textos-3878-555?style=flat-square)
@@ -100,8 +100,6 @@ el text original com a clau.
 
 ## Limitacions
 
-- **Encara no s'ha provat a ATAK.** El codi és el d'atak-es, que sí que s'hi ha provat, però la traducció
-  catalana pot tenir textos que no caben o que en context es llegeixen malament.
 - **Els avisos emergents (toasts)** els dibuixa Android a partir de la versió 11, fora d'ATAK, i no es tradueixen.
 - **El que es dibuixa dins del mapa** (etiquetes de ginys sobre el mapa) no es tradueix.
 - **Textos amb format** (negretes en alguns diàlegs) perden el format en traduir-se.
