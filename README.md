@@ -14,7 +14,11 @@ Català · [🇬🇧 English](README.en.md)
 ![Textos traduïts](https://img.shields.io/badge/textos-3878-555?style=flat-square)
 ![Sense Gradle](https://img.shields.io/badge/compila-sense_Gradle-555?style=flat-square)
 
-[Glossari](GLOSARIO.md) · [Com funciona](#com-funciona) · [Compilar](#compilar) · [Limitacions](#limitacions)
+[Captures](docs/CAPTURAS.md) · [Glossari](GLOSARIO.md) · [Com funciona](#com-funciona) · [Compilar](#compilar) · [Limitacions](#limitacions)
+
+<img src="docs/img/capturas/ajustes-bloodhound.png" width="100%" alt="Configuració de Bloodhound a ATAK-CIV traduïda al català per atak-ca">
+
+<img src="docs/img/capturas/menu-herramientas.jpg" width="100%" alt="Menú d'eines d'ATAK-CIV en català">
 
 </div>
 
