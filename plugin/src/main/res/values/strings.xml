@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ATAK en català</string>
+    <string name="app_desc">Tradueix al català la interfície d\'ATAK: descripcions, configuració, avisos i diàlegs. Els noms d\'eines com Bloodhound o Geofence es mantenen.</string>
+</resources>
