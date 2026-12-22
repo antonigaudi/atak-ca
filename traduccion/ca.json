@@ -1767,7 +1767,7 @@
   },
   "callforfire_text28": {
    "en": "\nLaser Code: ",
-   "es": " Código láser: ",
+   "es": "\nCódigo láser: ",
    "ca": "\nCodi làser: "
   },
   "callforfire_text3": {
@@ -5452,8 +5452,8 @@
   },
   "gain": {
    "en": "Gain: ",
-   "es": "Ganancia: ",
-   "ca": "Guany: "
+   "es": "Subida: ",
+   "ca": "Pujada: "
   },
   "gain_1": {
    "en": "Gain",
@@ -5462,8 +5462,8 @@
   },
   "gain_2": {
    "en": "Gain:",
-   "es": "Ganancia:",
-   "ca": "Guany:"
+   "es": "Subida:",
+   "ca": "Pujada:"
   },
   "gallery_no_items": {
    "en": "No files in gallery…",
@@ -7977,8 +7977,8 @@
   },
   "loss_2": {
    "en": "Loss:",
-   "es": "Pérdida:",
-   "ca": "Pèrdua:"
+   "es": "Bajada:",
+   "ca": "Baixada:"
   },
   "low": {
    "en": "Low",
@@ -9452,7 +9452,7 @@
   },
   "munitions_text6": {
    "en": "Munitions:\n",
-   "es": "Municiones: ",
+   "es": "Municiones:\n",
    "ca": "Municions:\n"
   },
   "must_select_emergency_type": {
@@ -15047,7 +15047,7 @@
   },
   "readout_text3": {
    "en": "Ordnance Requested: \n",
-   "es": "Munición solicitada:  ",
+   "es": "Munición solicitada: \n",
    "ca": "Munició sol·licitada: \n"
   },
   "really_quit_msg": {
@@ -19685,14 +19685,14 @@
    ],
    "es": [
     "Usuarios TAK",
-    "Aliados",
+    "Aliado",
     "Hostiles",
     "Personalizado",
     "Todos"
    ],
    "ca": [
     "Usuaris TAK",
-    "Aliats",
+    "Aliat",
     "Hostils",
     "Personalitzat",
     "Tots"
@@ -19706,13 +19706,13 @@
    ],
    "es": [
     "Entrada",
-    "Salida",
-    "Ambas"
+    "Salir",
+    "Ambos"
    ],
    "ca": [
     "Entrada",
-    "Sortida",
-    "Totes dues"
+    "Surt",
+    "Tots dos"
    ]
   },
   "grid_type_names": {
@@ -20018,7 +20018,7 @@
     "Continua",
     "Interrumpida",
     "No estándar",
-    "Ninguna"
+    "Ninguno"
    ],
    "ca": [
     "Contínua",
@@ -20187,5 +20187,14 @@
   "%dm %ds ago": "fa %dm %ds",
   "%ds ago": "fa %ds",
   "Adjust Toolbar Preferences": "Ajusta les preferències de la barra d'eines"
- }
+ },
+ "preferidos": [
+  "title",
+  "title2",
+  "import_manager",
+  "elevation_tools_title",
+  "video_player_title",
+  "mission_package_name",
+  "civ_fire_tools_title"
+ ]
 }
